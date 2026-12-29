@@ -41,7 +41,6 @@
 <summary><strong>Versions &amp; installation</strong></summary>
 
 - **[the7 visuals](https://github.com/K1llend/the7-visuals)** · 2.0.0-beta.14.1 · Place the JAR in your Minecraft 1.21.11 `mods` folder. Requires Java 21, Fabric Loader 0.20.0 or later and Fabric API.
-- **[The7Fps](https://github.com/K1llend/The7Fps)** · My personal Windows setup for Minecraft 1.21.11. The builder copies an existing Fabric installation into a separate game folder. Check the [required mods](https://github.com/K1llend/The7Fps#что-должно-быть-установлено) before choosing PvP, Max or Balanced.
 - **[ChessCoach](https://github.com/K1llend/ChessCoach)** · 2.5 · Open the APK on Android. This build still uses the name SevenCoach in the app.
 
 </details>
