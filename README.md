@@ -15,10 +15,6 @@
 >
 > Он описал событие, которое ещё не произошло.
 
-I build Minecraft mods and Android apps. Most of my ideas start with a small annoyance. I wanted to follow a song without switching windows, so I started putting lyrics inside Minecraft.
-
-Getting the words on screen was only half the job. I care just as much about when each line appears, how it fades and whether I can still see the fight.
-
 <br clear="all">
 
 <h2 align="center">Projects</h2>
