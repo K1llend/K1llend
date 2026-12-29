@@ -23,8 +23,6 @@
 
 **[the7 visuals](https://github.com/K1llend/the7-visuals)** · My Minecraft mod for a cleaner HUD, smoother hand animations and lyrics that float in the world.
 
-**[The7Fps](https://github.com/K1llend/The7Fps)** · Three Fabric presets I made for my GTX 1060. Try PvP, Max or Balanced in a separate game folder.
-
 **[ChessCoach](https://github.com/K1llend/ChessCoach)** · Play against a bot on Android, then tap a move to see where the game turned.
 
 <br clear="all">
